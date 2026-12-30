@@ -1,10 +1,10 @@
 # ZeroHero / Networking · الشبكات
 
-[ZeroHero](https://github.com/ZeroHero-Labs) · [Collection 1.1](https://github.com/ZeroHero-Labs/Hero-Network/releases/tag/v1.1.0) · [SHA-256 1.1](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/SHA256SUMS.txt) · [Release 1.0](https://github.com/ZeroHero-Labs/Hero-Network/releases/tag/v1.0.0) · [SHA-256](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.0.0/SHA256SUMS.txt) · [Issues](https://github.com/ZeroHero-Labs/Hero-Network/issues)
+[ZeroHero](https://github.com/ZeroHero-Labs) · [Collection 1.2](https://github.com/ZeroHero-Labs/Hero-Network/releases/tag/v1.2.0) · [SHA-256 1.2](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/SHA256SUMS.txt) · [Collection 1.1](https://github.com/ZeroHero-Labs/Hero-Network/releases/tag/v1.1.0) · [SHA-256 1.1](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/SHA256SUMS.txt) · [Release 1.0](https://github.com/ZeroHero-Labs/Hero-Network/releases/tag/v1.0.0) · [SHA-256](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.0.0/SHA256SUMS.txt) · [Issues](https://github.com/ZeroHero-Labs/Hero-Network/issues)
 
-New in collection 1.1 • The new apps add XLSX reports, session activity, optional notifications and a Save settings button for language, theme and alerts. Settings are saved next to the EXE.
+In 1.2, select a row for details. Collapse the sidebar with ☰. Click a chart bar to see the result count for that run. Use Save settings to keep preferences beside the EXE.
 
-الأدوات الجديدة بتدعم تصدير Excel وسجل الجلسة والتنبيهات. حفظ اللغة والمظهر اختياري جنب ملف التشغيل.
+في إصدار ١٫٢ اختار صف لعرض التفاصيل، واضغط ☰ لو محتاج مساحة أكبر للجدول. اضغط على عمود في الرسم عشان تعرف عدد النتائج في كل مرة. حفظ الإعدادات اختياري.
 
 **Windows x64** · Each new utility is a single unsigned EXE with the runtime bundled. No PowerShell or separate .NET installation is required. Temporary extraction may occur. Verify the hash before running. Start normally and elevate only when necessary.
 
@@ -18,6 +18,11 @@ Switch language or theme in the sidebar. Right-click rows for actions. Search an
 
 | Tool · الأداة | الاستخدام | Download · تحميل |
 |---|---|---|
+| [Hero IPAM](https://github.com/ZeroHero-Labs/Hero-Network#hero-ipam) · IPv4 register | سجل العناوين | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroIPAM.exe) |
+| [Hero DNS Manager](https://github.com/ZeroHero-Labs/Hero-Network#hero-dns-manager) · Windows DNS A records | سجلات DNS | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroDNSManager.exe) |
+| [Hero Route Monitor](https://github.com/ZeroHero-Labs/Hero-Network#hero-route-monitor) · IPv4 route changes | تغييرات المسار | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroRouteMonitor.exe) |
+| [Hero VPN Monitor](https://github.com/ZeroHero-Labs/Hero-Network#hero-vpn-monitor) · Tunnel status | متابعة اتصال VPN | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroVPNMonitor.exe) |
+| [Hero Subnet Studio](https://github.com/ZeroHero-Labs/Hero-Network#hero-subnet-studio) · VLSM planning | تخطيط الشبكات | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroSubnetStudio.exe) |
 | [Hero SNMP Dashboard](https://github.com/ZeroHero-Labs/Hero-Network#hero-snmp-dashboard) · Interface traffic and errors | عدادات المنفذ | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/HeroSNMPDashboard.exe) |
 | [Hero Network Diagram](https://github.com/ZeroHero-Labs/Hero-Network#hero-network-diagram) · Interactive CSV topology | رسم الشبكة | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/HeroNetworkDiagram.exe) |
 | [Hero DHCP Manager](https://github.com/ZeroHero-Labs/Hero-Network#hero-dhcp-manager) · IPv4 scopes and utilization | متابعة نطاقات DHCP | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/HeroDHCPManager.exe) |
@@ -27,6 +32,66 @@ Switch language or theme in the sidebar. Right-click rows for actions. Search an
 | [Hero Uptime](https://github.com/ZeroHero-Labs/Hero-Tools#hero-uptime) · Host and website availability | متابعة توافر المواقع والأجهزة | [EXE](https://github.com/ZeroHero-Labs/Hero-Tools/releases/download/v1.3.0/HeroUptime.exe) |
 
 Existing tools retain their original guides and releases. الأدوات السابقة محتفظة بروابطها الأصلية.
+
+## Hero IPAM
+
+Enter a subnet from /16 to /32. Right-click an address to assign or reserve it, then save the JSON register. Map shows the first 1,024 addresses. Unassigned means no entry in your register. No network probes or DHCP changes are made.
+
+<div dir="rtl">
+
+اكتب النطاق وبعدها كليك يمين لتخصيص عنوان أو حجزه. احفظ السجل قبل الخروج. الخريطة بتعرض أول ١٠٢٤ عنوان. العنوان الفاضي في السجل ممكن يكون مستخدم فعليًا على الشبكة.
+
+</div>
+
+![Hero IPAM sample](HeroIPAM.png)
+
+## Hero DNS Manager
+
+Enter example.test dns01 dns02 to compare IPv4 records using Windows DNS WMI. Dynamic timestamps older than 30 days need review. Add A creates a static record with a one-hour TTL after confirmation. Requires authorized DNS access.
+
+<div dir="rtl">
+
+اكتب اسم المنطقة وبعده اسم سيرفر أو اتنين وبينهم مسافات. راجع اختلاف العناوين وتاريخ السجل قبل أي تعديل. السجل اللي عدّى عليه ٣٠ يوم ممكن يكون لسه مستخدم. إضافة A محتاجة صلاحية على خادم Windows DNS.
+
+</div>
+
+![Hero DNS Manager sample](HeroDNSManager.png)
+
+## Hero Route Monitor
+
+Enter a single destination and run Trace. Compare the last responding hop with Changes. Each hop gets three attempts, up to 30 hops or five silent hops in a row. Routers can ignore probes while forwarding traffic normally.
+
+<div dir="rtl">
+
+اكتب وجهة واحدة وابدأ التتبع. كل نقطة ليها ٣ محاولات. لو راوتر ما ردّش والوجهة النهائية ردّت، ما تعتبرش ده لوحده دليل على فقد بيانات. راجع تغيّر العناوين من Changes.
+
+</div>
+
+![Hero Route Monitor sample](HeroRouteMonitor.png)
+
+## Hero VPN Monitor
+
+Watch recognized Windows tunnel adapters and compare disconnects against RasClient events. Duration starts when the app first observes a connection. Latency uses the Windows route to your endpoint, which may bypass the tunnel.
+
+<div dir="rtl">
+
+فعّل المتابعة وراجع وقت الفصل مع أحداث RasClient. المدة محسوبة من أول ما البرنامج شاف الاتصال. اختار عنوان داخلي لاختبار الاستجابة وراجع المسار، خصوصًا مع تقسيم حركة المرور.
+
+</div>
+
+![Hero VPN Monitor sample](HeroVPNMonitor.png)
+
+## Hero Subnet Studio
+
+Try 192.0.2.0/24 10:100 20:50. The first VLAN needs 100 hosts and the second needs 50. VLSM assigns the largest block first. Overlap compares space-separated CIDRs without changing network settings.
+
+<div dir="rtl">
+
+جرّب المثال الجاهز. الرقم قبل النقطتين هو رقم VLAN واللي بعده عدد الأجهزة. البرنامج بيبدأ بأكبر نطاق. لو عندك تقسيمة جاهزة، اكتب النطاقات وبينها مسافات في Overlap عشان تراجع التداخل.
+
+</div>
+
+![Hero Subnet Studio sample](HeroSubnetStudio.png)
 
 ## Hero SNMP Dashboard
 
